@@ -1,7 +1,7 @@
-### [Home](https://github.com/wi11ahern/will-wiki/wiki/)
+# [Home](https://github.com/wi11ahern/will-wiki/wiki/)
 
-### Resources
+## Resources
 
-#### Tools
-##### Git
+### Tools
+#### Git
 - [Git: Commit Conventions](https://github.com/wi11ahern/will-wiki/wiki/Git:+Commit+Conventions)
