@@ -1,3 +1,14 @@
+# VSCode: User Settings
+## Extensions
+- Live Server
+- Material Theme Icons
+- Prettier - Code Formatter
+- Python
+- Pylance
+- Vim
+- YAML
+
+## settings.json
 ```json
 {
   "editor.formatOnSave": true,
