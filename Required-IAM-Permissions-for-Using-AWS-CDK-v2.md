@@ -22,5 +22,5 @@ CDK uses a combination of roles to perform  deployments. Even though these roles
 * s3:ListBucket
 * s3:GetBucketLocation
 
-## Resources
-- [AWS CDK Core Concepts](https://docs.aws.amazon.com/cdk/v2/guide/core_concepts.html)
+## References
+1. [AWS CDK Core Concepts](https://docs.aws.amazon.com/cdk/v2/guide/core_concepts.html)
