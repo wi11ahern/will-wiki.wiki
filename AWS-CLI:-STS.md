@@ -13,6 +13,7 @@ aws sts [options]
 ```
 - `decode-authorization-message`: Decode an encoded AWS authorization request message.
   - `--encoded-message`: The encoded message string returned in the request response.
+- `get-caller-identity`: Returns details about the current IAM identity.
 
 ## Usage
 
@@ -20,4 +21,10 @@ aws sts [options]
 
 ```bash
 aws sts decode-authorization-message --encoded-message <value>
+```
+
+### Confirm what IAM identity you are authenticated as
+
+```bash
+aws sts get-caller-identity
 ```
