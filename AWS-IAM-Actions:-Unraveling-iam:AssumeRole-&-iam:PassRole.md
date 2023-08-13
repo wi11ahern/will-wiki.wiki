@@ -2,7 +2,7 @@
 
 Welcome to the world of AWS IAM, where permissions are the name of the game, and roles are the key players. Let's dive into the nuances of `iam:AssumeRole` and `iam:PassRole`.
 
-## The Role Changer: `iam:AssumeRole`
+## 🎭 The Role Changer: `iam:AssumeRole`
 
 `iam:AssumeRole` is all about stepping into another role's shoes. By assuming a role, AWS services or users can temporarily adopt its permissions. It's like temporarily getting a new set of tools from a toolbox, tailored for specific tasks.
 
@@ -17,7 +17,7 @@ While `iam:AssumeRole` is powerful, with great power comes great responsibility:
 - When possible, lean on AWS's service-linked roles. They're pre-configured and optimized for specific tasks.
 - Stay vigilant. Monitor `AssumeRole` activities in CloudTrail to ensure everything's above board.
 
-## The Role Messenger: `iam:PassRole`
+## 📬 The Role Messenger: `iam:PassRole`
 
 `iam:PassRole` is about entrusting an AWS service with a specific role. It's the act of saying, "Here, you can use this role and its permissions."
 
