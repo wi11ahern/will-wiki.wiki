@@ -18,6 +18,6 @@
 
 ### AWS
 
-- [iam:PassRole vs. iam:AssumeRole](https://github.com/wi11ahern/will-wiki/wiki/iam:PassRole+vs+iam:AssumeRole)
+- [iam:PassRole vs. iam:AssumeRole](https://github.com/wi11ahern/will-wiki/wiki/AWS+IAM+Actions:+Unraveling+iam:AssumeRole+&+iam:PassRole
 
 
