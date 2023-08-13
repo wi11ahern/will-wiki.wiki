@@ -14,4 +14,10 @@
 ### VSCode
 - [VSCode: User Settings](https://github.com/wi11ahern/will-wiki/wiki/VSCode:+User+Settings)
 
+## 📚 Resources
+
+### AWS
+
+- [iam:PassRole vs. iam:AssumeRole](https://github.com/wi11ahern/will-wiki/wiki/iam:PassRole+vs+iam:AssumeRole)
+
 
