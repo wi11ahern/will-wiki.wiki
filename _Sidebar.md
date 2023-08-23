@@ -22,4 +22,7 @@
 
 - [AWS IAM Actions: Unraveling iam:AssumeRole & iam:PassRole](https://github.com/wi11ahern/will-wiki/wiki/AWS+IAM+Actions:+Unraveling+iam:AssumeRole+&+iam:PassRole)
 
+### Linux
+- - [Linux Setup](https://github.com/wi11ahern/will-wiki/wiki/Linux+Setup)
+
 
